@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRUTALIST STUDIO</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript" src="script.js" defer></script>
+</head>
+<body>
+    <!-- Floating Elements -->
+    <div class="floating-element square" style="top: 20%; left: 10%;"></div>
+    <div class="floating-element circle" style="top: 60%; right: 15%;"></div>
+    <div class="floating-element square" style="bottom: 20%; left: 20%;"></div>
+    <div class="floating-element circle" style="top: 30%; right: 30%;"></div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="logo">BRUTAL.STUDIO</div>
+            <div class="nav-links">
+                <a onclick="showPage('home')">HOME</a>
+                <a onclick="showPage('about')">ABOUT</a>
+                <a onclick="showPage('services')">SERVICES</a>
+            </div>
+            <div class="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Page -->
+    <section id="home" class="page active">
+        <div class="home-hero">
+            <div class="hero-content">
+                <h1>BRUTAL</h1>
+                <p>RAW DESIGN • BOLD STATEMENTS • UNCOMPROMISING VISION</p>
+                <a class="cta-button" onclick="showPage('services')">EXPLORE WORK</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Page -->
+    <section id="about" class="page">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>WHO WE ARE</h2>
+                <p>We are digital rebels who believe in the power of raw, unfiltered design. Our brutalist approach strips away the unnecessary to reveal the essence of your message.</p>
+                <p>No sugar-coating. No gentle curves. Just pure, impactful design that demands attention and refuses to be ignored.</p>
+                <p>We create experiences that challenge conventions and leave lasting impressions through bold typography, stark contrasts, and unapologetic aesthetics.</p>
+            </div>
+            <div class="about-image"></div>
+        </div>
+    </section>
+
+    <!-- Services Page -->
+    <section id="services" class="page">
+        <div class="services-title">
+            <h2>WHAT WE DO</h2>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>WEB DESIGN</h3>
+                <p>Bold, functional websites that break the mold. We create digital experiences that are impossible to ignore, combining brutalist aesthetics with modern functionality.</p>
+            </div>
+            <div class="service-card">
+                <h3>BRANDING</h3>
+                <p>Identity systems that make a statement. We craft brands that stand out in a world of sameness, using raw typography and striking visual elements.</p>
+            </div>
+            <div class="service-card">
+                <h3>DIGITAL ART</h3>
+                <p>Experimental digital pieces that push boundaries. We create art that challenges perceptions and explores the intersection of technology and brutalist philosophy.</p>
+            </div>
+            <div class="service-card">
+                <h3>CONSULTING</h3>
+                <p>Strategic guidance for bold transformations. We help organizations embrace fearless design decisions that align with their most authentic vision.</p>
+            </div>
+        </div>
+    </section>
+
+    
+</body>
+</html>
